@@ -1,0 +1,12 @@
+"table","metric","passed","max_abs_error"
+"cell_summary","n_total",TRUE,0
+"cell_summary","n_metric",TRUE,0
+"cell_summary","mean",TRUE,7.21644966006352e-16
+"cell_summary","mcse",TRUE,1.49186218934005e-16
+"paired_policy_contrasts","n_pairs_total",TRUE,0
+"paired_policy_contrasts","n_pairs_metric",TRUE,0
+"paired_policy_contrasts","difference",TRUE,5.55111512312578e-16
+"paired_policy_contrasts","mcse",TRUE,4.16333634234434e-17
+"diagnostic_oracle_contrasts","n",TRUE,0
+"diagnostic_oracle_contrasts","difference",TRUE,5.55111512312578e-16
+"diagnostic_oracle_contrasts","mcse",TRUE,2.81892564846231e-18

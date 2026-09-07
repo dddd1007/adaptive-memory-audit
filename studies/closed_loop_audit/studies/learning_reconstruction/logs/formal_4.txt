@@ -1,0 +1,6 @@
+start_utc=2026-09-07T12:46:56.045 julia=1.12.7 architecture=aarch64 shard=4/4
+rep=100 elapsed_seconds=26.77
+rep=200 elapsed_seconds=53.99
+rep=300 elapsed_seconds=81.41
+rep=400 elapsed_seconds=108.72
+completed_datasets=800 invalid_analyses=0 elapsed_seconds=108.717 peak_rss_bytes=527450112 end_utc=2026-09-07T12:48:44.783

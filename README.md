@@ -192,3 +192,7 @@ See [`LICENSE`](LICENSE), [`DATA_LICENSE.md`](DATA_LICENSE.md), and
 [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt). The software and materials
 are provided without warranty. Users remain responsible for ethical and lawful
 handling of human-participant-derived data.
+
+## Learning-reconstruction extension
+
+The independent [learning-reconstruction study](studies/closed_loop_audit/studies/learning_reconstruction/README.md) adds 3,200 frozen-design simulations of update-family identification, state reconstruction and forward prediction under random/adaptive selection. Its [validation record](studies/closed_loop_audit/studies/learning_reconstruction/VALIDATION.md) and complete replication outputs accompany independent Julia/R checks. Correct family selection can coexist with substantial update-parameter error under response-model misspecification. These conditional simulation findings do not identify causal effects or validate psychological parameters in the empirical case. Prior modules and release tags are preserved.

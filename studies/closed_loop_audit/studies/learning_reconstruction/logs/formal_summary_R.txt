@@ -1,0 +1,5 @@
+There were 23 warnings (use warnings() to see them)
+null device 
+          1 
+summary_rows= 792  policy_contrasts= 396 
+independent summary checks= 11  passed

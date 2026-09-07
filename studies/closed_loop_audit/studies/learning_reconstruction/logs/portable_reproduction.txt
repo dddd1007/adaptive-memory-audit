@@ -1,0 +1,9 @@
+Test Summary:            | Pass  Total  Time
+Reconstruction extension |  139    139  3.5s
+Julia summaries: 28800 rows; 792 cell metrics, 396 policy contrasts, 160 oracle contrasts.
+checks= 345  passed= 345 
+There were 23 warnings (use warnings() to see them)
+null device 
+          1 
+summary_rows= 792  policy_contrasts= 396 
+independent summary checks= 11  passed

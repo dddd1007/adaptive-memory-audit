@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "datasets": 32,
+  "one_vs_four_process_byte_identity": true,
+  "thermal_status": "Unavailable from pmset in this sandbox; no thermal safety claim.",
+  "peak_worker_rss_bytes": [
+    464207872,
+    473006080,
+    458309632,
+    456867840
+  ]
+}

@@ -1,0 +1,13 @@
+julia_version = "1.12.7"
+architecture = "aarch64"
+frozen_utc = "2026-09-07T12:46:37.073"
+
+[source_hashes]
+"src/report.R" = "ed03c607daa42cea062bf3b87fb6fb304648c8bc741103ff31b6b4499a5df265"
+"src/validate.R" = "0e1e07637fdbce7d636785c814a475449129a6682380b721eb38fd8dd7736c8e"
+"config/design.toml" = "91465d6efbd0e9e6c27ca6926acad2a36877a7fad1d6264f88b3b51646958543"
+"src/Core.jl" = "96f07b252700c4fa901b9e3707fa7d2fc23bf8d459a80648fc72f51dea0f5d13"
+"src/run.jl" = "20ccdc1e0e8bdd232aed1e1aec5022542729f3006a3cb6393f287b5f29d8201b"
+"src/test.jl" = "265cc01210133129079d5c53c4d4eb572178ca1d72ff814ca93352be18c17ba7"
+"src/summarize.jl" = "ac27e02a2157a59f3e3d20e4f74d171b66b99d1d0f6fcc884c3c655e54ece0f5"
+"README.md" = "db5a1d8dccb73054333e42ab62a39d4a246069bf1dc22e3b772327b29a2270a5"
