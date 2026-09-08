@@ -1,0 +1,8 @@
+replications = 200
+replication_ids = "0:199 of the primary spaced-retrieval design"
+master_seed = 20260903
+policy_adaptivity = 0.70
+n_people = 30
+quadrature_nodes = 40
+# Diagnostic only: Gaussian location-scale residual approximation for each distinct
+# adjustment set. Does not identify a full conditional law from residual variance.

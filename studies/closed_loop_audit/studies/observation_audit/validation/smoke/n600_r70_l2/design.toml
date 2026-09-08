@@ -1,0 +1,60 @@
+calibration_holdout_tolerance = 0.005
+calibration_seed_offset = 100000000
+confirmatory_seed_offset = 200000000
+lambda = [0.0, 1.0, 2.0]
+master_seed = 20260905
+replications_per_condition = 1000
+status = "planned_not_implemented"
+study_id = "latent_initial_state_informative_observation"
+target_observation_rate = 0.81
+validation_seed_offset = 300000000
+
+[estimation]
+confidence_level = 0.95
+estimated = ["delay_coefficient", "state_coefficient", "previous_failure_coefficient", "retention"]
+gh_nodes = 21
+gh_validation_nodes = 41
+ignore_selection_probability_in_main_fit = true
+include_all_zero_observation_sequences = true
+initial_distribution = "conditional_normal_given_Z0"
+posterior_mean_multiplier = 0.7
+posterior_variance = 0.30000000000000004
+preselected_node_check_replicates_per_condition = 10
+
+[learner]
+failure_increment = -0.65
+retention = 0.75
+skip_rule = "decay_only"
+state_clip = [-4.5, 4.5]
+success_increment = 0.45
+
+[platform]
+accumulate_skipped_delay = false
+adaptivity = 0.7
+belief_clip = [-4.5, 4.5]
+belief_failure_increment = -0.6
+belief_retention = 0.7
+belief_success_increment = 0.4
+enactment_noise_sd = 0.5
+plan_intercept = 0.75
+plan_noise_sd = 0.2
+previous_failure_coefficient = -0.55
+skip_rule = "decay_only"
+
+[population]
+baseline_error_variance = 0.42857142857142866
+baseline_reliability = 0.7
+initial_state_variance = 1.0
+initial_structure = "independent_per_learner_item_sequence"
+items_per_learner = 20
+learners = 30
+opportunities = 8
+process_noise_sd = 0.0
+shared_random_effects = false
+
+[response]
+delay_coefficient = 0.25
+intercept = -2.4
+outcome_one = "failure"
+previous_failure_coefficient = 0.35
+state_coefficient = -0.55

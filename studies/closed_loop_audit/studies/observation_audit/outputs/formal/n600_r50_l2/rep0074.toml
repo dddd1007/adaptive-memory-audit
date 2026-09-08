@@ -1,0 +1,41 @@
+all_missing_sequences = 0
+alpha = 0.9392742812633514
+aware = false
+boundary = true
+elapsed_seconds = 3.29129875
+estimate = [0.08772125539953952, -0.12860121253969112, 0.44220409665437915, 0.9999967285615663]
+gradient_max = 2.2486777151409576e-6
+hessian_condition = 4.875738924872009e8
+hessian_min_eigenvalue = 2.248813424621371e-6
+information_correlations = [nan, nan, nan]
+integration_method = "piecewise_legendre"
+iterations = 8
+lambda = 2
+lower = [nan, nan, nan, nan]
+n_sequences = 600
+nll = 1119.3365632424707
+nodes = 16
+normalized_information_min_eigenvalue = nan
+observed_rate = 0.7916666666666666
+reliability = 0.5
+replication = 74
+se = [nan, nan, nan, nan]
+se_theta = [nan, nan, nan, nan]
+seed = 202609082074
+start_gradient_max = [2.2486777151409576e-6, 8.32189261656957e-6, 8.036658611265679e-6]
+start_nll = [1119.3365632424707, 1119.3365687750756, 1119.3365686919158]
+status = "boundary"
+stop_reason = "gradient"
+theta = [0.08772125539953952, -0.12860121253969112, 0.44220409665437915, 12.630277510327058]
+truth_nll = 1123.9298468405188
+truth_score_per_sequence = [0.031672178189512595, 0.05343602541471938, -0.0021920359837722396, -0.0075761020617068275]
+upper = [nan, nan, nan, nan]
+valid = false
+
+[fitted_clips]
+opportunity_rate = 0.009054068785863454
+sequence_rate = 0.04078000789347205
+
+[truth_clips]
+opportunity_rate = 0.0
+sequence_rate = 0.0

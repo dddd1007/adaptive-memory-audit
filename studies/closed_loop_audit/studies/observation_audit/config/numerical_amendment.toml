@@ -1,0 +1,9 @@
+reason = "Likelihood summation roundoff blocked a Newton step at n=6000"
+roundoff_bound_ulps = 64
+required_gradient_reduction_factor = 0.5
+validity_gradient_tolerance_unchanged = 0.00001
+all_conditions_refitted = true
+replications_changed = false
+seeds_changed = false
+calibration_changed = false
+superseded_outputs = "provenance/before_roundoff"

@@ -1,0 +1,19 @@
+replications = 200
+baseline_sizes = [600, 2400, 6000]
+reliabilities = [0.9, 0.7, 0.5]
+lambdas = [0, 1, 2]
+calibration_sequences = 100000
+calibration_bisections = 24
+target_rate = 0.81
+holdout_tolerance = 0.005
+formal_seed = 202609080000
+smoke_seed = 202609089000
+calibration_seed = 202609084000
+holdout_seed = 202609085000
+profile_replicates = [1, 50, 100]
+profile_grid = [-0.30, -0.15, 0.0, 0.15, 0.30, 0.35, 0.45, 0.60, 0.75, 0.90]
+validation_replicates = [1, 100]
+# Baseline n=600/r=.90/lambda=0 is shared with the reliability grid.
+# Formal per-cell seed = formal_seed + 1000*(reliability_index-1) + replication.
+# Same seed across lambda within reliability. N comparisons are not assumed nested.
+# All original response/update parameters and validity tolerances are unchanged.

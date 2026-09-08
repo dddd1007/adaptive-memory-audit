@@ -6,7 +6,7 @@ Julia implements simulation and estimation. R independently checks likelihood fi
 
 ## Evidence and version boundaries
 
-- `outputs_julia/` contains retained earlier Monte Carlo outputs. These were subjected to current focal checks and independent regression refits; they were not all freshly simulated on the current machine.
+- `outputs_julia/` preserves original outputs. `studies/legacy_certification/` now contains a complete rerun with unchanged DGPs, seeds and replication counts: all 39,000 regression/OLS fits passed; 1,592 of 1,600 initial dynamic fits passed the documented criteria. All invalid attempts remain in the denominators. Full original coefficient/SE/df agreement and independent summaries passed 113 checks.
 - `studies/informative_observation/outputs/confirmatory/` contains the final 3 × 1,000-replication response-only likelihood study. All 3,000 original seeds were uniformly refitted with clipping-aware piecewise Gauss-Legendre integration. Valid fits number 994, 990 and 987; all other fits retain boundary status and count as noncoverage in unconditional summaries.
 - Earlier GH21 results and numerical diagnostics remain explicitly named for provenance. They do not supply the final reported coefficients or intervals.
 - Known-observation-mechanism joint fits are fixed-sample numerical references, not another complete 3,000-replication performance study or a proof that unknown observation mechanisms are identified.
@@ -14,6 +14,41 @@ Julia implements simulation and estimation. R independently checks likelihood fi
 - `validation/CR2_COORDINATE_AUDIT.md` describes the Pearson linearization used for independent CR2 agreement. Default GLM adjustment coordinates need not give identical standard errors.
 
 The `planned_not_implemented` string in the original `design.toml` is retained as part of the hashed design specification. Actual completion and numerical refinement are documented by the frozen run manifest, `execution.toml`, replication files, and `validation/DESIGN_AND_RUN_NOTES.md`. Historical validation reports describe their original runs; they are not current blanket certification.
+
+## September 8 baseline and sensitivity extension
+
+`studies/observation_audit/` contains 2,200 completed fits: baseline sample sizes
+600/2,400/6,000 and reliability .90/.70/.50 crossed with observation strength
+0/1/2 (200 fixed replications per unique cell). Of these, 2,171 fits met all
+criteria and 29 reached the declared boundary. The baseline previous-failure
+bias diminished toward zero with sample size. Lower reliability did not
+monotonically amplify that coefficient's observation contrast; delay and state
+were more sensitive in the .50/lambda-2 condition. The new .90/lambda-2 contrast
+was +.0030 (MCSE .0136), while the original 1,000-pair study reported -.0199
+(.0060). The smaller independent batch did not reproduce the sign; batches were
+not pooled. See complete estimates, paired differences, interactions and all
+validity denominators in `outputs/formal/`.
+
+A documented objective-roundoff safeguard was frozen before uniformly rerunning
+all extension fits. It does not relax final gradient, boundary or information
+criteria. The vendor source and original study remain unchanged.
+`studies/marginalization_check/` gives two distinct adjustment-set diagnostics
+using 200 original datasets. Gaussian residual approximations yield mean local
+slope factors .997 and .996; these are not exact collapsibility results.
+
+The additional portable checker runs in an isolated copy:
+
+```bash
+bash tools/run_audit_revision_check.sh /path/to/new-audit-check-directory
+```
+
+It verifies all extension result identities and source hashes, 42 invariants,
+complete R summary/paired/interaction checks, 22 independent fixed likelihoods,
+the full original-output comparison, four independent dynamic refits and two
+marginalization checks. Full Monte Carlo rerun commands, independent optimization
+checks, 22 quadrature comparisons and 99 profile points are documented within
+the three study folders. Postprocessing manifests supplement the immutable
+pre-run freezes.
 
 ## Requirements
 

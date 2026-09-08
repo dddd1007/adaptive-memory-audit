@@ -1,0 +1,53 @@
+[r50_l0]
+alpha = 1.4500101755059984
+holdout_rate = 0.80960125
+n_sequences = 100000
+training_rate = 0.8101475
+
+[r50_l1]
+alpha = 1.0186485946178436
+holdout_rate = 0.80898125
+n_sequences = 100000
+training_rate = 0.81000125
+
+[r50_l2]
+alpha = 0.9392742812633514
+holdout_rate = 0.80898125
+n_sequences = 100000
+training_rate = 0.8099975
+
+[r70_l0]
+alpha = 1.4500101755059984
+holdout_rate = 0.80965
+n_sequences = 100000
+training_rate = 0.8102175
+
+[r70_l1]
+alpha = 1.021940141916275
+holdout_rate = 0.808925
+n_sequences = 100000
+training_rate = 0.80999875
+
+[r70_l2]
+alpha = 0.9459237158298492
+holdout_rate = 0.80870375
+n_sequences = 100000
+training_rate = 0.81
+
+[r90_l0]
+alpha = 1.4500101755059984
+holdout_rate = 0.80918125
+n_sequences = 100000
+training_rate = 0.80982
+
+[r90_l1]
+alpha = 1.0243154466152191
+holdout_rate = 0.8093725
+n_sequences = 100000
+training_rate = 0.81
+
+[r90_l2]
+alpha = 0.948866456747055
+holdout_rate = 0.8094375
+n_sequences = 100000
+training_rate = 0.80999875

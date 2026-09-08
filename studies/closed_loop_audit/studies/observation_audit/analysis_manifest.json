@@ -1,0 +1,8 @@
+{
+  "analysis/check_fixed.R": "246b7a75db1f44d446a1a8fe4c4ea3dbd11f049d06fbb3aaf11b63903ee66808",
+  "analysis/plots.R": "58bae253db8218de4d0bff6d0e0549b171a8875aebd3dacc027e62556139f78b",
+  "analysis/profile_stable.jl": "c4fa6c0a4a150055b50b6cbf8ac17fa565abd0576c99be226df4c9c5982127a9",
+  "analysis/quadrature_checks.jl": "9b52779a64352f55194022113e4713b4115894b138c5b3d2abd02f5a1131911e",
+  "analysis/validate_complete.R": "a1870510af4b2de9aa04de79cd4022f12c0adb052f360a809c3157e1a3455c63",
+  "analysis/validation_manifest.jl": "acf98bd8912344ae1f7df769f349594bbc22aa85960ee5c778f7e71f21d341e3"
+}

@@ -4,6 +4,8 @@
 
 The current closed-loop audit study is available in [studies/closed_loop_audit](studies/closed_loop_audit/README.md), with its own reproduction entry points, frozen informative-observation experiment and independent Julia/R checks. The repository-root workflow and the version 1.0.0 citation below describe the earlier release. They have been preserved for reproducibility; the newer study has not been assigned a new release DOI. Manuscript and submission documents remain outside this repository.
 
+The September 8 extension adds 2,200 baseline/reliability fits, complete numerical certification of the original regression and dynamic conditions, and conditional-mixture diagnostics. Results include a diminishing baseline bias and nonmonotone parameter-specific sensitivity; the smaller independent batch did not reproduce the original previous-failure contrast sign. Complete results and portable checks are linked in the study README.
+
 ## Earlier release
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21850352.svg)](https://doi.org/10.5281/zenodo.21850352)

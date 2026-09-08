@@ -1,0 +1,13 @@
+master_seed = 20260903
+primary_replications = 1000
+other_replications = 400
+logistic_score_tolerance = 0.00001
+dynamic_score_tolerance = 0.00001
+hessian_condition_limit = 10000000000.0
+parameter_boundary = 20.0
+gamma_boundary = 9.0
+hessian_step = 0.0002
+hessian_check_step = 0.0001
+# Original data, seed loops, replication counts and cluster interval formula retained.
+# New diagnostics do not change regression coefficients. Dynamic fits receive three
+# fixed starts, Newton refinement and positive-information certification.

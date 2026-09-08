@@ -1,0 +1,18 @@
+frozen_utc = "2026-09-08T09:09:44.395"
+
+[files]
+"config/calibration.toml" = "90f86c9bc5e0fff273ef5855e6748959b51612ccec5e521a8708cd9e3bc219bd"
+"config/design.toml" = "027d69c8e3669455a8d13a73561b4df8ed2702ec1ddccc5e24b4a3fb74502385"
+"config/numerical_amendment.toml" = "99c63682f85d1153be1de31a26bb575ccfe11842111dd633f4668e7f8dae96e1"
+"src/Audit.jl" = "384303a6d2561387719f5b143064a015e22fb059ba9cafc4acb029a658a39b5f"
+"src/StableOptimizer.jl" = "304f296745022d94b45e6cf949d87bd66793cf98d8950e385f87dd40ae002cb4"
+"src/calibrate.jl" = "5465f6a3b9b43006b6fea3f52f3c4bd8a99b80e063dc3d4a26f354cc3e20e355"
+"src/independent_R.R" = "501011065887effd72d69720961f87e4e9877c7238de5b2e28478edc6b95fb1d"
+"src/profile.jl" = "a3ade6d9bbb3f245e2b7b845f15d5bc08062d039732ed52ddf2522e8f60b24e9"
+"src/run.jl" = "eb853d32ca8b375198bc0255cee80ba3f343d0e97a3aeeab05f183b48c47132c"
+"src/summarize.jl" = "4902944bf63f57c067864d5c8a05197ab6ef60ffdda60fad32277ab40f326e79"
+"src/test.jl" = "67065743bb4c495336d4c4f90512bd665132f7bf8dd0a2b66f67a3e8c3430571"
+"src/validate_summary.R" = "8bbf4d7d7fe542259b0f3f6a52ab5ba1fa3accf784e4eb3a4bd3070f524b2d93"
+"vendor/config/design.toml" = "5df436b48d335834b61b4773c23f735a223f92d6975d0f54fb2230ded2cf9870"
+"vendor/config/execution.toml" = "41bb7e59f0a7356338fa02e462235a2391dcd196297191f9046820305ddc3657"
+"vendor/src/InformativeObservation.jl" = "e8e4185f2a767834481c1407112fcb915036f902016ce9e3a2bbbe84cb9f7c6a"
