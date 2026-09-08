@@ -1,0 +1,9 @@
+"check","value","pass"
+"positive_thresholds_identical","1724/1724/1724",TRUE
+"plan_subset_transitions","1724",TRUE
+"plan_subset_again","161",TRUE
+"subday_intervals_seconds","60/330/600",TRUE
+"all_transitions","2045",TRUE
+"all_again","199",TRUE
+"observational_learner_counts","30 in both certified architectures",TRUE
+"randomized_summary_present","4",TRUE

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1480" viewBox="0 0 1200 740"><rect width="1200" height="740" fill="white"/><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#444" stroke-width="1.5"/></marker></defs>
+<rect x="870" y="55" width="220" height="90" rx="6" fill="white" stroke="#23536c" stroke-width="2.2"/>
+<text x="980" y="93" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Learner state</text>
+<text x="980" y="128" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">X<tspan baseline-shift="sub" font-size="18">t</tspan><tspan baseline-shift="super" font-size="18">L</tspan></text>
+<rect x="610" y="55" width="220" height="90" rx="6" fill="white" stroke="#666" stroke-width="2.2"/>
+<text x="720" y="93" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Context</text>
+<text x="720" y="128" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">U<tspan baseline-shift="sub" font-size="18">t</tspan></text>
+<rect x="90" y="295" width="220" height="90" rx="6" fill="white" stroke="#805523" stroke-width="2.2"/>
+<text x="200" y="333" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">System belief</text>
+<text x="200" y="368" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">X<tspan baseline-shift="sub" font-size="18">t</tspan><tspan baseline-shift="super" font-size="18">S</tspan></text>
+<rect x="350" y="295" width="220" height="90" rx="6" fill="white" stroke="#805523" stroke-width="2.2"/>
+<text x="460" y="333" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Planned action</text>
+<text x="460" y="368" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">P<tspan baseline-shift="sub" font-size="18">t</tspan></text>
+<rect x="610" y="295" width="220" height="90" rx="6" fill="white" stroke="#805523" stroke-width="2.2"/>
+<text x="720" y="333" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Enacted action</text>
+<text x="720" y="368" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">E<tspan baseline-shift="sub" font-size="18">t</tspan></text>
+<rect x="870" y="295" width="220" height="90" rx="6" fill="white" stroke="#23536c" stroke-width="2.2"/>
+<text x="980" y="333" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Response</text>
+<text x="980" y="368" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Y<tspan baseline-shift="sub" font-size="18">t+1</tspan></text>
+<rect x="870" y="555" width="220" height="90" rx="6" fill="white" stroke="#666" stroke-width="2.2"/>
+<text x="980" y="593" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Observation</text>
+<text x="980" y="628" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">R<tspan baseline-shift="sub" font-size="18">t</tspan></text>
+<rect x="490" y="555" width="220" height="90" rx="6" fill="white" stroke="#23536c" stroke-width="2.2"/>
+<text x="600" y="593" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Response record</text>
+<text x="600" y="628" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">R<tspan baseline-shift="sub" font-size="18">t</tspan>, Y<tspan baseline-shift="sub" font-size="18">t+1</tspan><tspan baseline-shift="super" font-size="18">obs</tspan></text>
+<rect x="90" y="555" width="220" height="90" rx="6" fill="white" stroke="#23536c" stroke-width="2.2"/>
+<text x="200" y="593" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">Updated history</text>
+<text x="200" y="628" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#222">H<tspan baseline-shift="sub" font-size="18">t+1</tspan></text>
+<path d="M310 340 H348" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M570 340 H608" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M830 340 H868" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M980 145 V293" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M720 145 V293" fill="none" stroke="#444" stroke-width="2.3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<path d="M762 145 L936 293" fill="none" stroke="#444" stroke-width="2.3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<path d="M1090 100 H1155 V600 H1092" fill="none" stroke="#444" stroke-width="2.3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="1140" y="220" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#222">Informative</text>
+<text x="1140" y="242" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#222">observation</text>
+<path d="M870 600 H712" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M936 385 L684 553" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M490 600 H312" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<path d="M200 555 V387" fill="none" stroke="#444" stroke-width="2.3"  marker-end="url(#arrow)"/>
+<text x="245" y="480" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#222">Next update</text>
+<text x="600" y="708" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#222">The recording gate retains the opportunity even when no response is observed.</text>
+</svg>

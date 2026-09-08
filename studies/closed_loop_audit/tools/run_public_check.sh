@@ -21,4 +21,5 @@ export JULIA_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 "$rscript_bin" --vanilla "$research/validation/submission_checks/check_coverage_identity.R" "$destination/checks" "$study"
 "$rscript_bin" --vanilla "$research/validation/validate_pearson_cr2.R" "$research" "$destination/checks/pearson_refits.csv"
 "$rscript_bin" --vanilla "$research/validation/submission_checks/check_public_evidence.R" "$research" "$destination/checks"
+"$rscript_bin" --vanilla "$research/validation/check_review_claims.R" "$research" "$destination/checks/review_claims.csv"
 echo 'Public reproduction checks passed. Stored Monte Carlo results were audited, not fully rerun.'

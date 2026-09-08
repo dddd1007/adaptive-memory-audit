@@ -79,3 +79,9 @@ The earlier full-study entry point is `run_all.sh`. Use it only in a separate co
 The only participant-level analysis input is the already minimized 2,045-row table in `empirical_workflow/data/analysis_transitions_deidentified.csv`. No raw exports, original identifiers, linkage keys, exact timestamps, learning-item content or manuscript/submission files are included. Synthetic latent-state validation datasets are simulated, not participant disclosures. Existing license and attribution files are preserved; see the repository-root licenses and the empirical workflow licenses.
 
 `SOURCE_SYNC_MANIFEST.csv` records byte-level correspondence with the local research working tree. The repository-root SHA256 manifest covers distributed files. Local manuscript editing, typesetting, correspondence and document-generation scripts remain outside the public research package.
+
+## Final manuscript reporting checks (8 September 2026)
+
+The final reporting revision adds an explicit observation gate to the conceptual decision diagram and an independent R check of empirical thresholds and simulation sample sizes. It does not change or rerun the frozen Monte Carlo results. `run_public_check.sh` now includes the eight reporting checks. Observational regression conditions use 30 learners; the 12-learner interval calibration pertains to the randomized additive study. The empirical next-study-day outcome refers to the next observed study day, not necessarily the next calendar day.
+
+Run the read-only checks with `Rscript --vanilla validation/check_review_claims.R . NEW_CHECKS.csv`. Regenerate the conceptual figure with `python3 tools/build_decision_audit.py --output-dir NEW_FIGURES`; this requires Node.js and the `sharp` package. `NODE_BIN` and `SHARP_MODULE` optionally specify their locations. The figure is a schematic, not an estimated causal graph.
