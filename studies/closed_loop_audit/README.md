@@ -1,6 +1,8 @@
 # Closed-loop audit computational study
 
-This directory contains the computational study accompanying the September 2026 revision on target-specific ignorability in adaptive learning logs. It is separate from the earlier repository-root study and its published release metadata. No new DOI or GitHub Release is implied.
+This directory contains the computational study accompanying the September 2026 revision on target-specific ignorability in adaptive learning logs. It is separate from the earlier repository-root study. The current repository release is v1.2.0; see the root CITATION.cff and RELEASE_NOTES.md. No unverified Zenodo DOI is used for this version.
+
+Current authors: Muxue Zhou, Zhen Xiao, and Xiaokai Xia (corresponding author), School of Educational Science, Hengyang Normal University. Zhen Xiao assisted Muxue Zhou with data collection and programming. See ../../CONTRIBUTORS.md for the full attribution. Numerical materials remain unchanged from computational commit 52eddb7a7e72c665f0353e278bdb5e5cd96b651b.
 
 Julia implements simulation and estimation. R independently checks likelihood fits and summaries and refits the regression benchmarks. The primary numerical findings include conditional-coefficient recovery across spaced retrieval and tutoring, randomized proximal assignment effects, and a matched-rate informative-observation experiment with uncertain initial state. The 12-learner empirical case is descriptive.
 

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite this software package and the accompanying article."
+type: software
+title: "Adaptive-memory audit: R and Julia reproducibility materials"
+version: "1.0.0"
+date-released: "2026-08-08"
+doi: "10.5281/zenodo.21850352"
+license: MIT
+url: "https://doi.org/10.5281/zenodo.21850352"
+repository-code: "https://github.com/dddd1007/adaptive-memory-audit"
+authors:
+  - family-names: "Zhou"
+    given-names: "Muxue"
+    affiliation: "School of Educational Science, Hengyang Normal University"
+  - family-names: "Xia"
+    given-names: "Xiaokai"
+    affiliation: "School of Educational Science, Hengyang Normal University"
+abstract: >-
+  R and Julia code, minimized de-identified analysis data, formal simulation
+  and empirical outputs, generated figures and tables, and validation records
+  for auditing psychological inferences about memory from adaptive learning
+  logs.
+keywords:
+  - memory dynamics
+  - adaptive learning
+  - spaced retrieval
+  - cognitive modeling
+  - model recovery
+  - policy logging
+  - micro-randomized trial
+  - WCLS
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21850352"
+    description: "This version (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.21850351"
+    description: "All versions (concept DOI)"
+  - type: url
+    value: "https://github.com/dddd1007/adaptive-memory-audit"
+    description: "Code and data repository"
+  - type: url
+    value: "https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.0.0"
+    description: "Versioned GitHub release v1.0.0"

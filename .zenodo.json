@@ -1,11 +1,15 @@
 {
-  "title": "Adaptive-memory audit: R and Julia reproducibility materials",
-  "version": "1.0.0",
+  "title": "Closed-loop adaptive-learning audit: Julia and R reproducibility materials",
+  "version": "1.2.0",
   "upload_type": "software",
-  "description": "Public R and Julia reproducibility materials for the article \"Auditing psychological inferences about memory from adaptive learning logs: Cognitive-model recovery, policy logging, and randomized validation\". Includes analysis source code, one minimized de-identified empirical transition table, formal simulation and empirical outputs, generated figures and tables, and validation records. Software under MIT; de-identified data and generated research products under CC BY 4.0.",
+  "description": "Computational materials accompanying \"Interpreting adaptive learning logs: An audit of inferential targets and observation mechanisms\". The current study is in studies/closed_loop_audit. Includes the 3,000-fit isolated observation study, the 2,200-fit baseline and reliability extension, independent Julia/R validation, and minimized de-identified analysis data. This release changes attribution and release metadata relative to computational commit 52eddb7a7e72c665f0353e278bdb5e5cd96b651b; frozen simulation sources, designs and numerical outputs are unchanged. Julia 1.12.7 and R 4.6.1 describe the current study; repository-root requirements describe the preserved earlier workflow. Software is MIT; data, outputs and documentation are CC BY 4.0. Manuscripts, correspondence, raw participant exports and linkage keys are excluded.",
   "creators": [
     {
       "name": "Zhou, Muxue",
+      "affiliation": "School of Educational Science, Hengyang Normal University"
+    },
+    {
+      "name": "Xiao, Zhen",
       "affiliation": "School of Educational Science, Hengyang Normal University"
     },
     {
@@ -14,29 +18,22 @@
     }
   ],
   "keywords": [
-    "memory dynamics",
     "adaptive learning",
-    "spaced retrieval",
-    "cognitive modeling",
-    "model recovery",
-    "policy logging",
-    "micro-randomized trial",
-    "WCLS",
-    "reproducibility",
-    "open science"
+    "learning analytics",
+    "ignorability",
+    "simulation",
+    "causal inference",
+    "missing data",
+    "reproducibility"
   ],
   "license": "MIT",
   "access_right": "open",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/dddd1007/adaptive-memory-audit",
-      "relation": "isSupplementTo",
-      "resource_type": "software"
-    },
-    {
-      "identifier": "https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.0.0",
+      "identifier": "https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.2.0",
       "relation": "isIdenticalTo",
       "resource_type": "software"
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.22743916"
 }

@@ -1,15 +1,38 @@
 # Adaptive-memory audit
 
-## September 2026 computational update
+## Current release: v1.2.0 (14 September 2026)
 
-The current closed-loop audit study is available in [studies/closed_loop_audit](studies/closed_loop_audit/README.md), with its own reproduction entry points, frozen informative-observation experiment and independent Julia/R checks. The repository-root workflow and the version 1.0.0 citation below describe the earlier release. They have been preserved for reproducibility; the newer study has not been assigned a new release DOI. Manuscript and submission documents remain outside this repository.
+The current closed-loop audit study is available in [studies/closed_loop_audit](studies/closed_loop_audit/README.md), with its own reproduction entry points, frozen informative-observation experiment and independent Julia/R checks. The repository-root workflow and the historical version 1.0.0 citation below describe the earlier release. They remain preserved for reproducibility. Version 1.2.0 identifies the current September study; its corresponding Zenodo DOI is https://doi.org/10.5281/zenodo.22743916. Manuscript and submission documents remain outside this repository.
 
 The September 8 extension adds 2,200 baseline/reliability fits, complete numerical certification of the original regression and dynamic conditions, and conditional-mixture diagnostics. Results include a diminishing baseline bias and nonmonotone parameter-specific sensitivity; the smaller independent batch did not reproduce the original previous-failure contrast sign. Complete results and portable checks are linked in the study README.
+
+## Current authors and citation
+
+**Muxue Zhou, Zhen Xiao, and Xiaokai Xia**, School of Educational Science,
+Hengyang Normal University. Xiaokai Xia is the corresponding author.
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the confirmed contributions.
+
+Accompanying manuscript: *Interpreting adaptive learning logs: An audit of
+inferential targets and observation mechanisms*. No journal publication DOI is
+claimed. Manuscript authorship is separate from the historical records below.
+
+```text
+Zhou, M., Xiao, Z., & Xia, X. (2026). Closed-loop adaptive-learning audit:
+Julia and R reproducibility materials (Version 1.2.0) [Computer software].
+https://doi.org/10.5281/zenodo.22743916
+```
+
+GitHub's citation panel now describes v1.2.0. Both `CITATION.cff` and
+`.zenodo.json` have matching creators, title and version. See
+[RELEASE_NOTES.md](RELEASE_NOTES.md) for the archived-version boundaries.
+The numerical evidence remains frozen at computational commit
+`52eddb7a7e72c665f0353e278bdb5e5cd96b651b`; the metadata update does not
+represent a new simulation run.
 
 ## Earlier release
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21850352.svg)](https://doi.org/10.5281/zenodo.21850352)
-[![GitHub release](https://img.shields.io/github/v/release/dddd1007/adaptive-memory-audit)](https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.0.0)
+[![GitHub release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.0.0)
 
 Public R and Julia reproducibility materials for:
 
@@ -155,7 +178,7 @@ estimands, direction, bias, coverage, recovery criteria, and validation checks.
 Floating-point and platform differences can prevent byte-identical Monte Carlo
 files across systems.
 
-## Citation
+## Historical v1.0.0 citation
 
 | Item | Link |
 |---|---|
@@ -165,11 +188,11 @@ files across systems.
 | Concept DOI (all versions) | <https://doi.org/10.5281/zenodo.21850351> |
 | Zenodo record | <https://zenodo.org/records/21850352> |
 
-GitHub renders citation metadata from [`CITATION.cff`](CITATION.cff). Please
-cite both this software package and the accompanying article when using the
-materials.
+The original citation metadata is preserved in
+[`metadata/history/v1.0.0/CITATION.cff`](metadata/history/v1.0.0/CITATION.cff).
+Use this historical citation only for the corresponding earlier materials.
 
-Suggested software citation:
+Suggested historical software citation:
 
 ```text
 Zhou, M., & Xia, X. (2026). Adaptive-memory audit: R and Julia reproducibility
@@ -179,8 +202,7 @@ https://doi.org/10.5281/zenodo.21850352
 
 Prefer the **version DOI** (`10.5281/zenodo.21850352`) when citing this exact
 release. Use the **concept DOI** (`10.5281/zenodo.21850351`) only when you want
-to cite the software as a whole across versions. After the article is published,
-add the article DOI to `CITATION.cff`.
+to cite the software as a whole across versions. The current September study uses the v1.2.0 citation above.
 
 ## Licenses
 
