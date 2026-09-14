@@ -2,6 +2,8 @@
 
 ## Current release: v1.2.0 (14 September 2026)
 
+**Archival status (14 September):** GitHub v1.2.0 is published and its asset checksum is verified. Zenodo DOI `10.5281/zenodo.22743916` is reserved, but upload to that draft is incomplete; the new Zenodo record is not yet published. Until it is published, obtain and cite the [versioned GitHub release](https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.2.0).
+
 The current closed-loop audit study is available in [studies/closed_loop_audit](studies/closed_loop_audit/README.md), with its own reproduction entry points, frozen informative-observation experiment and independent Julia/R checks. The repository-root workflow and the historical version 1.0.0 citation below describe the earlier release. They remain preserved for reproducibility. Version 1.2.0 identifies the current September study; its corresponding Zenodo DOI is https://doi.org/10.5281/zenodo.22743916. Manuscript and submission documents remain outside this repository.
 
 The September 8 extension adds 2,200 baseline/reliability fits, complete numerical certification of the original regression and dynamic conditions, and conditional-mixture diagnostics. Results include a diminishing baseline bias and nonmonotone parameter-specific sensitivity; the smaller independent batch did not reproduce the original previous-failure contrast sign. Complete results and portable checks are linked in the study README.
