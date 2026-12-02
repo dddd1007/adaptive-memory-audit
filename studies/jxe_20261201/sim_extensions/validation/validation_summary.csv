@@ -1,0 +1,53 @@
+check_id,scope,unit,total_checks,passed_checks,failed_checks,status,metric,value,threshold,source,details
+ext_a_r_fixed_data,Extension A fixed-data refits,parameter rows,100,100,0,PASS,max_objective_difference,7.73070496506989e-12,1e-7,validation/r_ext_a_refits.csv,8 frozen datasets
+ext_a_r_fixed_data,Extension A fixed-data refits,parameter rows,,,,,max_estimate_difference,1.09865623265648e-7,,validation/r_ext_a_refits.csv,Configured parameter rule combines absolute and relative tolerances
+ext_a_r_fixed_data,Extension A fixed-data refits,parameter rows,,,,,max_se_difference,0.0000369779240045887,,validation/r_ext_a_refits.csv,Configured SE rule combines absolute and relative tolerances
+ext_b_r_fixed_data,Extension B fixed-data refits,parameter rows,32,32,0,PASS,max_objective_difference,7.73070496506989e-12,1e-7,validation/r_ext_b_refits.csv,6 frozen datasets; fit rows include observation-aware and observation-omitting likelihoods
+ext_b_r_fixed_data,Extension B fixed-data refits,parameter rows,,,,,max_absolute_accumulated_log_delay_error,9.76996261670138e-15,1e-11,validation/r_ext_b_refits.csv,R rebuilt the physical delay before taking its log
+ext_b_r_fixed_data,Extension B fixed-data refits,parameter rows,,,,,max_estimate_difference,0.00000310887896781686,,validation/r_ext_b_refits.csv,Configured parameter rule combines absolute and relative tolerances
+ext_b_r_fixed_data,Extension B fixed-data refits,parameter rows,,,,,max_se_difference,2.10330613592546e-7,,validation/r_ext_b_refits.csv,Configured SE rule combines absolute and relative tolerances
+ext_c_r_fixed_data_core,"Extension C fixed-data refits, excluding CI endpoint criterion",estimator rows,120,120,0,PASS,max_coefficient_difference,5.68309399540112e-10,1e-8,validation/r_ext_c_refits.csv,16 frozen datasets; all core comparisons apply the archived thresholds
+ext_c_r_fixed_data_core,"Extension C fixed-data refits, excluding CI endpoint criterion",estimator rows,,,,,max_se_difference,5.31918606383464e-11,1e-8,validation/r_ext_c_refits.csv,
+ext_c_r_fixed_data_core,"Extension C fixed-data refits, excluding CI endpoint criterion",estimator rows,,,,,max_df_difference,2.03925765163149e-9,1e-7,validation/r_ext_c_refits.csv,
+ext_c_r_fixed_data_core,"Extension C fixed-data refits, excluding CI endpoint criterion",estimator rows,,,,,max_truncated_ess_difference,5.61328761250479e-11,0.000001,validation/r_ext_c_refits.csv,
+ext_c_r_fixed_data_core,"Extension C fixed-data refits, excluding CI endpoint criterion",estimator rows,,,,,max_belief_recursion_error,9.76996261670138e-15,1e-11,validation/r_ext_c_refits.csv,
+ext_c_r_fixed_data_core,"Extension C fixed-data refits, excluding CI endpoint criterion",estimator rows,,,,,max_reconstruction_recursion_error,9.76996261670138e-15,1e-11,validation/r_ext_c_refits.csv,
+ext_c_r_fixed_data_composite,Extension C original composite fixed-data checks,estimator rows,120,119,1,FAIL,max_endpoint_difference,0.00000794884764043768,0.000001,validation/r_ext_c_refits.csv; logs/r_validate_confirmatory.log,Sole failure was tutor b0=0.35 reliability=0.90 rep 1 ipw_estimated; all metrics other than CI passed
+ext_c_r_fixed_data_exception,Extension C original composite exception,estimator row,,,,,df,1.48626739415924,,validation/qt_low_df_audit.json,Archived Julia df; fixed-data refit CI difference and stored-input qt difference are distinct
+ext_c_r_fixed_data_exception,Extension C original composite exception,estimator row,,,,,max_endpoint_difference_using_stored_julia_inputs,0.000007948847204897191,0.000001,validation/qt_low_df_audit.json,Only the critical value is substituted
+r_rebuilt_summaries,Independent R summaries and contrasts,metric rows,1060,1060,0,PASS,max_absolute_difference,4.21884749357559e-15,1e-10,validation/r_summary_checks.csv,"400 A summaries, 100 A contrasts, 64 B summaries, 16 B contrasts, 480 C summaries"
+r_rebuilt_summaries,Independent R summaries and contrasts,metric rows,1060,1060,0,PASS,max_absolute_difference,4.2188474935755949e-15,1e-10,validation/validate_independent.R,Summary computations rerun in memory with local R 4.6.2; no archived file was written
+ext_b_quadrature,Extension B 16 versus 32 nodes and half Hessian step,parameter rows,96,96,0,PASS,max_nll_difference,4.54747350886464e-13,0.001,outputs/ext_b_quadrature_audit.csv,24 fits; 88 rows valid under both settings and 8 rows matched boundary status
+ext_b_quadrature,Extension B 16 versus 32 nodes and half Hessian step,parameter rows,,,,,max_estimate_difference,2.55351295663786e-15,,outputs/ext_b_quadrature_audit.csv,Configured estimate rule combines absolute and relative tolerances
+ext_b_quadrature,Extension B 16 versus 32 nodes and half Hessian step,parameter rows,,,,,max_finite_se_difference,8.44410960598729e-9,,outputs/ext_b_quadrature_audit.csv,88 finite comparisons; configured SE rule combines absolute and relative tolerances
+ext_b_quadrature_breakdown,lambda=0; matched valid status,parameter rows,44,44,0,PASS,max_nll_difference,4.54747350886464e-13,0.001,outputs/ext_b_quadrature_audit.csv,
+ext_b_quadrature_breakdown,lambda=2; matched valid status,parameter rows,44,44,0,PASS,max_nll_difference,4.54747350886464e-13,0.001,outputs/ext_b_quadrature_audit.csv,
+ext_b_quadrature_breakdown,lambda=2; matched boundary status,parameter rows,8,8,0,PASS,max_nll_difference,2.27373675443232e-13,0.001,outputs/ext_b_quadrature_audit.csv,
+qt_all,All Extension C replication-estimator rows,estimator rows,24000,23672,328,EXCEEDS_TOLERANCE,max_absolute_endpoint_difference,0.001294417449301477,0.000001,validation/qt_low_df_audit.json,328 rows and 656 endpoints exceeded 1e-6
+qt_all,All Extension C replication-estimator rows,estimator rows,,,,,max_absolute_critical_difference,0.0010890765068882757,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_all,All Extension C replication-estimator rows,estimator rows,24000,24000,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 17347 rows
+qt_all,All Extension C replication-estimator rows,estimator rows,24000,24000,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 17494 rows
+qt_df_lt_2,Extension C rows with df < 2,estimator rows,555,227,328,EXCEEDS_TOLERANCE,max_absolute_endpoint_difference,0.001294417449301477,0.000001,validation/qt_low_df_audit.json,328 rows and 656 endpoints exceeded 1e-6
+qt_df_lt_2,Extension C rows with df < 2,estimator rows,,,,,max_absolute_critical_difference,0.0010890765068882757,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_df_lt_2,Extension C rows with df < 2,estimator rows,555,555,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 519 rows
+qt_df_lt_2,Extension C rows with df < 2,estimator rows,555,555,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 524 rows
+qt_df_ge_2,Extension C rows with df >= 2,estimator rows,23445,23445,0,PASS,max_absolute_endpoint_difference,5.4820604500349646e-8,0.000001,validation/qt_low_df_audit.json,0 rows and 0 endpoints exceeded 1e-6
+qt_df_ge_2,Extension C rows with df >= 2,estimator rows,,,,,max_absolute_critical_difference,6.663026219655421e-8,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_df_ge_2,Extension C rows with df >= 2,estimator rows,23445,23445,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 16828 rows
+qt_df_ge_2,Extension C rows with df >= 2,estimator rows,23445,23445,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 16970 rows
+qt_df_lt_2_detail,spaced/ipw_estimated,estimator rows,3,2,1,EXCEEDS_TOLERANCE,max_absolute_endpoint_difference,0.000009118326506296626,0.000001,validation/qt_low_df_audit.json,1 rows and 2 endpoints exceeded 1e-6
+qt_df_lt_2_detail,spaced/ipw_estimated,estimator rows,,,,,max_absolute_critical_difference,0.000028238701470506555,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_df_lt_2_detail,spaced/ipw_estimated,estimator rows,3,3,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 3 rows
+qt_df_lt_2_detail,spaced/ipw_estimated,estimator rows,3,3,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 3 rows
+qt_df_lt_2_detail,spaced/ipw_known,estimator rows,3,2,1,EXCEEDS_TOLERANCE,max_absolute_endpoint_difference,0.000020109375344468106,0.000001,validation/qt_low_df_audit.json,1 rows and 2 endpoints exceeded 1e-6
+qt_df_lt_2_detail,spaced/ipw_known,estimator rows,,,,,max_absolute_critical_difference,0.0000616319875481608,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_df_lt_2_detail,spaced/ipw_known,estimator rows,3,3,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 3 rows
+qt_df_lt_2_detail,spaced/ipw_known,estimator rows,3,3,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 3 rows
+qt_df_lt_2_detail,tutor/ipw_estimated,estimator rows,289,108,181,EXCEEDS_TOLERANCE,max_absolute_endpoint_difference,0.001294417449301477,0.000001,validation/qt_low_df_audit.json,181 rows and 362 endpoints exceeded 1e-6
+qt_df_lt_2_detail,tutor/ipw_estimated,estimator rows,,,,,max_absolute_critical_difference,0.0010890765068882757,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_df_lt_2_detail,tutor/ipw_estimated,estimator rows,289,289,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 269 rows
+qt_df_lt_2_detail,tutor/ipw_estimated,estimator rows,289,289,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 272 rows
+qt_df_lt_2_detail,tutor/ipw_known,estimator rows,260,115,145,EXCEEDS_TOLERANCE,max_absolute_endpoint_difference,0.0005957758080068487,0.000001,validation/qt_low_df_audit.json,145 rows and 290 endpoints exceeded 1e-6
+qt_df_lt_2_detail,tutor/ipw_known,estimator rows,,,,,max_absolute_critical_difference,0.0009284241845861629,,validation/qt_low_df_audit.json,Julia critical value inferred from archived interval width
+qt_df_lt_2_detail,tutor/ipw_known,estimator rows,260,260,0,PASS,conditional_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 244 rows
+qt_df_lt_2_detail,tutor/ipw_known,estimator rows,260,260,0,PASS,zla_coverage_disagreements,0,0,validation/qt_low_df_audit.json,Julia and R each cover 246 rows

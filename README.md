@@ -1,6 +1,28 @@
 # Adaptive-memory audit
 
-## Current release: v1.2.0 (14 September 2026)
+## Current study: v1.3.0 (2 December 2026) - JXE revision
+
+The current December 2026 *Journal of Experimental Education* (JXE) methodological study is available in [studies/jxe_20261201](studies/jxe_20261201/README.md), building directly on the preserved September 2026 baseline benchmarks (`studies/closed_loop_audit/`) and the preserved historical `v1.0.0` workflow at the repository root.
+
+Accompanying manuscript: *When Is Adaptive Selection Ignorable? Auditing Measurement, Regression, and Causal Claims From Closed-Loop Learning Logs*. No journal publication DOI or new Zenodo DOI is claimed for this commit. Manuscript files, supplemental PDFs/DOCX files, editorial correspondence, raw client exports, original identifiers, exact timestamps, learning-item text, and private linkage keys remain excluded from this repository.
+
+Key additions in `studies/jxe_20261201/`:
+
+- **Confirmatory simulation extensions (`sim_extensions/`, Julia 1.13.1 + Base R 4.6.2):** 47,200 replication rows across Extensions A (joint nuisance estimation and update-rule misspecification, 400 paired replications), B (matched-rate `.810` informative observation with accumulated physical delay across skips, 400 paired replications + 96/96 32-node quadrature audits), and C (eight-opportunity logistic non-collapsibility, symmetric analyst history reconstruction, and stabilized IPW across 8 cells x 400 replications). Pre-run SHA-256 hashes (10/10) are frozen in `PRE_RUN_HASHES.sha256`; independent Base R refits and summary reconstructions pass 100/100 (Ext. A), 32/32 (Ext. B), 120/120 core metrics (Ext. C; 119/120 composite at `1e-6` CI endpoint tolerance due to 1 low-`df` IPW fit at `df = 1.486`, with full 24,000-row Base R `qt()` audit in `validation/qt_low_df_audit.json` confirming 0/24,000 coverage discrepancies), and 1,060/1,060 summary checks.
+- **Repaired descriptive 12-learner Anki audit (`empirical_fix/`, Base R 4.6.2):** Eliminates legacy logistic-intercept ridge shrinkage and simultaneous sample/scale/penalty variation on the minimized de-identified transition table (`studies/closed_loop_audit/empirical_workflow/data/analysis_transitions_deidentified.csv`), verified across 18/18 independent Base R checks. Strictly descriptive; confidence intervals and `p`-values are intentionally omitted.
+- **Dual-encoded figures (`figures/` and `scripts/build_figures.py`):** Four publication figures in SVG and 450-dpi PNG with verified 8-bit grayscale print previews, reproducible directly from repository outputs.
+
+### Current authors and citation (v1.3.0)
+
+**Muxue Zhou, Zhen Xiao, and Xiaokai Xia** (corresponding author, ORCID: <https://orcid.org/0000-0002-5212-7180>), School of Educational Science, Hengyang Normal University. See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the confirmed CRediT contributions and [RELEASE_NOTES.md](RELEASE_NOTES.md) for version boundaries. Historical metadata for `v1.0.0` and `v1.2.0` is preserved under `metadata/history/`.
+
+```text
+Zhou, M., Xiao, Z., & Xia, X. (2026). Adaptive-learning selection ignorability
+audit: Julia, R, and Python reproducibility materials (Version 1.3.0)
+[Computer software]. https://github.com/dddd1007/adaptive-memory-audit
+```
+
+## Previous release: v1.2.0 (14 September 2026)
 
 **Archival status (14 September):** GitHub v1.2.0 is published and its asset checksum is verified. Zenodo DOI `10.5281/zenodo.22743916` is reserved, but upload to that draft is incomplete; the new Zenodo record is not yet published. Until it is published, obtain and cite the [versioned GitHub release](https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.2.0).
 
@@ -8,7 +30,7 @@ The current closed-loop audit study is available in [studies/closed_loop_audit](
 
 The September 8 extension adds 2,200 baseline/reliability fits, complete numerical certification of the original regression and dynamic conditions, and conditional-mixture diagnostics. Results include a diminishing baseline bias and nonmonotone parameter-specific sensitivity; the smaller independent batch did not reproduce the original previous-failure contrast sign. Complete results and portable checks are linked in the study README.
 
-## Current authors and citation
+## v1.2.0 authors and citation
 
 **Muxue Zhou, Zhen Xiao, and Xiaokai Xia**, School of Educational Science,
 Hengyang Normal University. Xiaokai Xia is the corresponding author.

@@ -1,0 +1,12 @@
+blas_threads = 1
+ext_a_rows = 20000
+ext_b_rows = 3200
+ext_c_rows = 24000
+finished = "2026-12-02T12:26:09.144"
+julia_version = "1.13.1"
+pre_run_hashes_sha256 = "191a4ef0fc1ee3754749724fb6af0710c599c38c1776325f24e145ca264b3155"
+started = "2026-12-02T11:48:13.583"
+status = "completed"
+verified_frozen_files = 10
+wall_seconds = 2275.561000108719
+workers_ext_b = 4

@@ -1,0 +1,20 @@
+{
+  "analysis": "JXE unconfounded descriptive empirical ridge and logging audit",
+  "generated_utc": "2026-12-02T11:08:37Z",
+  "r_version": "R version 4.6.2 (2026-10-29 ucrt)",
+  "platform": "x86_64-w64-mingw32",
+  "readonly_input": "studies/closed_loop_audit/empirical_workflow/data/analysis_transitions_deidentified.csv",
+  "readonly_input_sha256": "6207261f40f709c5425aeed54676958a1a91a210254265555b0447892f13c008",
+  "intercept_penalized": false,
+  "reference_sample": "Panel_A_schedule_eligible_n1724",
+  "reference_action_sd_log1p_days": 0.511605628091,
+  "full_sample_action_sd_log1p_days": 0.525456951285,
+  "n_full_transitions": 2045,
+  "n_full_again": 199,
+  "n_eligible_transitions": 1724,
+  "n_eligible_again": 161,
+  "sensitivity_grid_cells": 64,
+  "identifiable_cells_total": 53,
+  "identifiable_cells_at_C_Inf": 5,
+  "max_abs_gradient_across_identifiable_fits": 6.215887e-13
+}

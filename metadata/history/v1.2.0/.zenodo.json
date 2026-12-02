@@ -1,0 +1,39 @@
+{
+  "title": "Closed-loop adaptive-learning audit: Julia and R reproducibility materials",
+  "version": "1.2.0",
+  "upload_type": "software",
+  "description": "Computational materials accompanying \"Interpreting adaptive learning logs: An audit of inferential targets and observation mechanisms\". The current study is in studies/closed_loop_audit. Includes the 3,000-fit isolated observation study, the 2,200-fit baseline and reliability extension, independent Julia/R validation, and minimized de-identified analysis data. This release changes attribution and release metadata relative to computational commit 52eddb7a7e72c665f0353e278bdb5e5cd96b651b; frozen simulation sources, designs and numerical outputs are unchanged. Julia 1.12.7 and R 4.6.1 describe the current study; repository-root requirements describe the preserved earlier workflow. Software is MIT; data, outputs and documentation are CC BY 4.0. Manuscripts, correspondence, raw participant exports and linkage keys are excluded.",
+  "creators": [
+    {
+      "name": "Zhou, Muxue",
+      "affiliation": "School of Educational Science, Hengyang Normal University"
+    },
+    {
+      "name": "Xiao, Zhen",
+      "affiliation": "School of Educational Science, Hengyang Normal University"
+    },
+    {
+      "name": "Xia, Xiaokai",
+      "affiliation": "School of Educational Science, Hengyang Normal University"
+    }
+  ],
+  "keywords": [
+    "adaptive learning",
+    "learning analytics",
+    "ignorability",
+    "simulation",
+    "causal inference",
+    "missing data",
+    "reproducibility"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.2.0",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ],
+  "doi": "10.5281/zenodo.22743916"
+}

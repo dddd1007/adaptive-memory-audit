@@ -1,0 +1,31 @@
+Analysis script: analyse_empirical_jxe.R
+Execution timestamp (UTC): 2026-12-02 11:08:37 UTC
+R version: R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32
+Read-only input relative path: studies/closed_loop_audit/empirical_workflow/data/analysis_transitions_deidentified.csv
+Read-only input SHA256: 6207261f40f709c5425aeed54676958a1a91a210254265555b0447892f13c008
+Reference action SD (Panel A n=1724 log1p gap): 0.511605628091
+
+--- sessionInfo() ---
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26340)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_Singapore.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_Singapore.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_Singapore.utf8
+[4] LC_NUMERIC=C                                   
+[5] LC_TIME=Chinese (Simplified)_Singapore.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2 tools_4.6.2   

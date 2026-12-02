@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "Cite this version for the September 2026 closed-loop audit study. Historical v1.0.0 metadata is preserved under metadata/history/v1.0.0."
+message: "Cite this version for the December 2026 JXE revision study. Historical v1.0.0 and v1.2.0 metadata are preserved under metadata/history/."
 type: software
-title: "Closed-loop adaptive-learning audit: Julia and R reproducibility materials"
-version: "1.2.0"
-date-released: "2026-09-14"
-doi: "10.5281/zenodo.22743916"
+title: "Adaptive-learning selection ignorability audit: Julia, R, and Python reproducibility materials"
+version: "1.3.0"
+date-released: "2026-12-02"
 license: MIT
-url: "https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.2.0"
+url: "https://github.com/dddd1007/adaptive-memory-audit"
 repository-code: "https://github.com/dddd1007/adaptive-memory-audit"
 authors:
   - family-names: "Zhou"
@@ -18,20 +17,26 @@ authors:
   - family-names: "Xia"
     given-names: "Xiaokai"
     affiliation: "School of Educational Science, Hengyang Normal University"
+    orcid: "https://orcid.org/0000-0002-5212-7180"
 abstract: >-
-  Computational materials accompanying Interpreting adaptive learning logs:
-  An audit of inferential targets and observation mechanisms. Includes
-  spaced-retrieval and tutoring simulations, the 3000-fit observation study,
-  a 2200-fit baseline and reliability extension, independent Julia/R checks,
-  and minimized analysis data for a descriptive 12-learner case.
+  Computational reproducibility materials accompanying When Is Adaptive
+  Selection Ignorable? Auditing Measurement, Regression, and Causal Claims
+  From Closed-Loop Learning Logs. Includes baseline spaced-retrieval and
+  adaptive-tutoring simulations, the matched-rate informative-observation
+  benchmark (S9), confirmatory Extensions A through C (joint nuisance
+  estimation and update-rule misspecification, accumulated physical delay
+  under informative observation, and eight-opportunity non-collapsibility,
+  symmetric analyst reconstruction, and stabilized IPW), independent Base R
+  verification, a fixed-sample unpenalized-intercept descriptive audit of a
+  minimized 12-learner dataset, and dual-encoded figure builders.
 keywords:
-  - adaptive learning
-  - learning analytics
-  - ignorability
-  - simulation
+  - adaptive learning systems
+  - selection ignorability
+  - Monte Carlo simulation
+  - longitudinal educational data
   - causal inference
-  - missing data
+  - reproducibility
 identifiers:
   - type: url
-    value: "https://github.com/dddd1007/adaptive-memory-audit/releases/tag/v1.2.0"
-    description: "Versioned GitHub release v1.2.0"
+    value: "https://github.com/dddd1007/adaptive-memory-audit"
+    description: "GitHub repository"

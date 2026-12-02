@@ -1,0 +1,182 @@
+# Predeclared simulation extensions specification for JXE submission.
+# All parameters, seed namespaces, replication counts, and validity criteria
+# are frozen prior to running confirmatory replications.
+
+study_bundle = "jxe_20261201_sim_extensions"
+status = "prespecified_design"
+master_seed = 202612010000
+
+[namespaces]
+ext_b_calibration_offset = 10000000
+ext_a_pseudotrue_offset = 11000000
+ext_a_confirmatory_offset = 20000000
+ext_b_confirmatory_offset = 30000000
+ext_c_spaced_offset = 40000000
+ext_c_tutor_offset = 50000000
+ext_a_smoke_offset = 91000000
+ext_b_smoke_offset = 92000000
+ext_c_smoke_offset = 93000000
+
+[extension_a]
+replications = 400
+learners = 30
+items_per_learner = 20
+opportunities = 8
+adaptivities = [0.0, 0.70]
+ability_sd = 0.65
+difficulty_sd = 0.65
+residual_init_sd = 0.35
+plan_intercept = 0.75
+plan_prev_coef = -0.55
+plan_noise_sd = 0.20
+enactment_noise_sd = 0.50
+platform_retention = 0.70
+platform_success_inc = 0.40
+platform_failure_inc = -0.60
+belief_clip = [-4.5, 4.5]
+true_intercept = -2.40
+true_delay_coef = 0.25
+true_state_coef = -0.55
+true_prev_coef = 0.35
+true_retention = 0.75
+true_success_inc = 0.45
+true_failure_inc = -0.65
+true_update_scale = 1.00
+state_clip = [-4.5, 4.5]
+misspec_symmetric_success_inc = 0.55
+misspec_symmetric_failure_inc = -0.55
+misspec_omitted_process_noise_sd = 0.20
+pseudotrue_sequences = 60000
+max_iterations = 120
+gradient_tolerance = 0.00001
+equivalent_nll_atol = 0.00000001
+maximum_hessian_condition = 10000000000.0
+gamma_boundary = 9.0
+log_kappa_boundary = 3.5
+parameter_boundary = 20.0
+hessian_step = 0.00001
+
+[extension_b]
+replications = 400
+learners = 30
+items_per_learner = 20
+opportunities = 8
+lambdas = [0.0, 2.0]
+target_observation_rate = 0.81
+calibration_sequences = 100000
+holdout_sequences = 100000
+calibration_holdout_tolerance = 0.005
+initial_state_variance = 1.0
+baseline_reliability = 0.90
+baseline_error_variance = 0.1111111111111111
+posterior_mean_multiplier = 0.90
+posterior_variance = 0.10
+adaptivity = 0.70
+plan_intercept = 0.75
+plan_prev_coef = -0.55
+plan_noise_sd = 0.20
+enactment_noise_sd = 0.50
+platform_retention = 0.70
+platform_success_inc = 0.40
+platform_failure_inc = -0.60
+belief_clip = [-4.5, 4.5]
+response_intercept = -2.40
+true_delay_coef = 0.25
+true_state_coef = -0.55
+true_prev_coef = 0.35
+true_retention = 0.75
+true_success_inc = 0.45
+true_failure_inc = -0.65
+state_clip = [-4.5, 4.5]
+skip_delay_rule = "accumulated_physical_delay"
+integration_method = "piecewise_legendre"
+integration_nodes_main = 16
+integration_nodes_check = 32
+integration_normal_breaks = [-10.0, -6.0, -3.0, 0.0, 3.0, 6.0, 10.0]
+max_iterations = 100
+gradient_tolerance = 0.00001
+equivalent_nll_atol = 0.00000001
+maximum_hessian_condition = 10000000000.0
+gamma_boundary = 9.0
+parameter_boundary = 20.0
+hessian_step = 0.0001
+hessian_step_check = 0.00005
+starts = [[0.1, -0.4, 0.2, 0.6190392084062235], [0.5, -0.9, 0.6, 1.7346010553881064], [-0.1, -0.2, 0.5, -0.4054651081081643]]
+preselected_quadrature_check_reps = 10
+
+[extension_c]
+replications = 400
+adaptivity = 0.70
+reliabilities = [0.90, 0.60]
+ipw_weight_lower = 0.02
+ipw_weight_upper = 50.0
+glm_max_iterations = 100
+glm_step_tolerance = 0.000000001
+glm_gradient_tolerance = 0.000001
+glm_focal_boundary = 15.0
+
+[extension_c.spaced]
+learners = 30
+items_per_learner = 20
+opportunities = 8
+intercepts = [-2.40, -1.00]
+ability_sd = 0.65
+difficulty_sd = 0.65
+residual_init_sd = 0.35
+plan_intercept = 0.75
+plan_prev_coef = -0.55
+plan_noise_sd = 0.20
+enactment_noise_sd = 0.50
+true_delay_coef = 0.25
+true_state_coef = -0.55
+true_prev_coef = 0.35
+true_retention = 0.75
+true_success_inc = 0.45
+true_failure_inc = -0.65
+process_noise_sd = 0.20
+platform_retention = 0.70
+platform_success_inc = 0.40
+platform_failure_inc = -0.60
+recon_retention = 0.82
+recon_success_inc = 0.35
+recon_failure_inc = -0.50
+state_clip = [-4.5, 4.5]
+
+[extension_c.tutor]
+learners = 30
+skills_per_learner = 6
+opportunities = 8
+intercepts = [0.35, 2.00]
+grand_mean_init = 0.15
+ability_sd = 0.80
+challenge_sd = 0.45
+residual_init_sd = 0.25
+plan_offset = -0.35
+plan_noise_sd = 0.10
+enactment_noise_sd = 0.25
+difficulty_grid_step = 0.25
+difficulty_clip = [-2.25, 2.25]
+true_gain = 0.30
+true_drift = 0.04
+platform_gain = 0.25
+platform_drift = 0.04
+recon_gain = 0.36
+recon_drift = 0.03
+state_clip = [-4.5, 4.5]
+
+[validation_tolerances]
+r_objective_atol = 0.0000001
+r_parameter_atol = 0.0001
+r_parameter_rtol = 0.001
+r_se_atol = 0.0001
+r_se_rtol = 0.005
+r_glm_coef_atol = 0.00000001
+r_glm_se_atol = 0.00000001
+r_glm_df_atol = 0.0000001
+r_summary_atol = 0.0000000001
+quadrature_parameter_atol = 0.0001
+quadrature_parameter_rtol = 0.001
+quadrature_se_atol = 0.0001
+quadrature_se_rtol = 0.005
+quadrature_nll_atol = 0.001
+hessian_check_atol = 0.002

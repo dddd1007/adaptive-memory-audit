@@ -1,0 +1,12 @@
+{
+  "validator": "validate_empirical_jxe.R",
+  "validated_utc": "2026-12-02T11:08:48Z",
+  "r_version": "R version 4.6.2 (2026-10-29 ucrt)",
+  "checks_passed": 18,
+  "checks_total": 18,
+  "all_passed": true,
+  "max_penalized_gradient": 9.976742e-14,
+  "max_mle_gradient": 3.795632e-11,
+  "max_loo_gradient": 9.682249e-14,
+  "max_intercept_score_sum": 1.797174e-13
+}

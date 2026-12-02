@@ -1,0 +1,18 @@
+calibration_seed = 202622010001
+calibration_sequences = 100000
+holdout_seed = 202622010002
+holdout_sequences = 100000
+skip_delay_rule = "accumulated_physical_delay"
+status = "calibrated_on_independent_data"
+target_observation_rate = 0.81
+
+[[conditions]]
+alpha = 1.4500101755059986
+holdout_rate = 0.81012875
+lambda = 0.0
+training_rate = 0.81009125
+[[conditions]]
+alpha = 0.9800985790789127
+holdout_rate = 0.81049125
+lambda = 2.0
+training_rate = 0.80999875

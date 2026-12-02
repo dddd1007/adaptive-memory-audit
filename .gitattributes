@@ -11,6 +11,8 @@
 *.txt text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+*.py text eol=lf
+studies/jxe_20261201/sim_extensions/config/PRE_RUN_HASHES.sha256 -text
 
 *.docx binary
 *.pdf binary

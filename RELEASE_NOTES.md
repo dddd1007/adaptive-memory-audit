@@ -1,5 +1,19 @@
 # Release notes
 
+## v1.3.0 (2 December 2026) - JXE revision: Extensions A-C, empirical audit repair, and dual-encoded figures
+
+Release date: 2 December 2026.
+
+This update adds `studies/jxe_20261201/` accompanying the *Journal of Experimental Education* (JXE) methodological manuscript *When Is Adaptive Selection Ignorable? Auditing Measurement, Regression, and Causal Claims From Closed-Loop Learning Logs*. All prior `v1.0.0` root files and `v1.2.0` `studies/closed_loop_audit/` files remain preserved unchanged; historical `v1.2.0` citation metadata is archived under `metadata/history/v1.2.0/`.
+
+Highlights:
+
+- **Simulation Extensions A, B, and C (`studies/jxe_20261201/sim_extensions/`):** Executed in Julia 1.13.1 under a 10-file pre-run SHA-256 freeze (`PRE_RUN_HASHES.sha256`, internal provenance control only, not public preregistration) and independently verified in Base R 4.6.2 (100/100 Ext. A refits, 32/32 Ext. B refits, 96/96 Ext. B quadrature audits, 120/120 Ext. C core checks, 1,060/1,060 summary reconstructions, plus full 24,000-row Base R `qt()` low-`df` audit in `qt_low_df_audit.json` showing 0/24,000 coverage disagreements).
+- **Empirical workflow repair (`studies/jxe_20261201/empirical_fix/`):** Unpenalized-intercept ridge logistic audit holding sample, action scaling unit, and regularization constant across progressive specifications on the minimized 12-learner de-identified dataset, verified across 18/18 independent Base R checks. Strictly descriptive.
+- **Dual-encoded figures (`studies/jxe_20261201/figures/` and `scripts/build_figures.py`):** Four color and 8-bit grayscale-verified figures reproducible directly inside this repository.
+
+No new Zenodo DOI is claimed for v1.3.0 at this commit. Manuscripts, PDFs, DOCX files, editorial correspondence, raw client exports, and private linkage keys remain excluded.
+
 ## v1.2.0 — September 2026 closed-loop audit study
 
 Release date: 14 September 2026.
